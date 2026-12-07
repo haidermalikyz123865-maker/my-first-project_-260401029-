@@ -2,6 +2,6 @@
 ## About
 This is my first GitHub repository created in ICT Lab.
 ## Student Info
-- Name: [Your Name]
+- Name: Haider Khan
  - Program: BSIT
- -  Date: October, 2025 
+ -  Date: October, 2026 
