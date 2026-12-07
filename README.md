@@ -8,6 +8,6 @@ This is my first GitHub repository created in ICT Lab.
 
 
 ## Skills Im Learning
-1:GitHub
-2:ICT concepts
-3:GitHub and version control
+- GitHub
+- ICT concepts
+- GitHub and version control
